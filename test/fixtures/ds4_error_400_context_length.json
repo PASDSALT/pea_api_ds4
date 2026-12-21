@@ -1,0 +1,1 @@
+{"type":"error","error":{"type":"invalid_request_error","message":"Prompt has 400005 tokens, but the configured context size is 131072 tokens","n_prompt_tokens":400005,"n_ctx":131072}}
